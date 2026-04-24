@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '452404020202'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Wurth Elektronik", "452404020202" (!) = "", "452404020202", "Other", "710-452404020202", "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/452404020202?qs=sPbYRqrBIVktTZStfNgfZw%3D%3D", "MINI SLIDE SWITCH 9.0MMX3.5MM. D 9x3.5mm THT Same Side Connection Slide Switch WS-SLTV ORDER CODE 4", "https://katalog.we-online.de/em/datasheet/452404020202.pdf", "5.9 mm"
+END_PART
+
+END.
